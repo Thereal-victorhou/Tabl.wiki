@@ -56,4 +56,12 @@
 * userId references Users
 * restaurantId references Restaurants
 
+## Categories
 
+| Column Name    | Data Type     | Details               |
+| -------------- | ------------- | --------------------- |
+| id             | integer       | not null, primary key |
+| type           | string        | not null              |
+| restaurantId   | integer       | not null              |
+
+* restaurantId references Restaurants
