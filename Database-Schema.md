@@ -27,7 +27,7 @@
 | Column Name    | Data Type     | Details               |
 | -------------- | ------------- | --------------------- |
 | id             | integer       | not null, primary key |
-| urls           | string        | not null              |
+| url            | string        | not null              |
 | restaurantId   | integer       | not null              |
 
 ## Reviews
