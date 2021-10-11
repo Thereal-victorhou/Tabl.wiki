@@ -30,6 +30,8 @@
 | url            | string        | not null              |
 | restaurantId   | integer       | not null              |
 
+* restaurantId references Restaurants
+
 ## Reviews
 
 | Column Name    | Data Type     | Details               |
