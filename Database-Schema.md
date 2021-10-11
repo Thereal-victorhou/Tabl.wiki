@@ -19,11 +19,9 @@
 | name           | string        | not null, unique      |
 | location       | string        | not null, unique      |
 | phoneNumber    | integer       | unique                |
-| photoGalleryId | integer       | not null              |
 | createdAt      | datetime      | not null              |
 | updatedAt      | datetime      | not null              |
 
-* photoGalleryId references Photos
 
 ## Photos
 
@@ -31,6 +29,8 @@
 | -------------- | ------------- | --------------------- |
 | id             | integer       | not null, primary key |
 | urls           | string        | not null              |
+| restaurantId   | integer       | not null              |
+
 
 ## Reviews
 
