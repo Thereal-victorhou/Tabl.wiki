@@ -22,7 +22,6 @@
 | createdAt      | datetime      | not null              |
 | updatedAt      | datetime      | not null              |
 
-
 ## Photos
 
 | Column Name    | Data Type     | Details               |
@@ -30,7 +29,6 @@
 | id             | integer       | not null, primary key |
 | urls           | string        | not null              |
 | restaurantId   | integer       | not null              |
-
 
 ## Reviews
 
@@ -62,6 +60,14 @@
 | -------------- | ------------- | --------------------- |
 | id             | integer       | not null, primary key |
 | type           | string        | not null              |
+
+## Restaurant_Categories
+
+| Column Name    | Data Type     | Details               |
+| -------------- | ------------- | --------------------- |
+| id             | integer       | not null, primary key |
 | restaurantId   | integer       | not null              |
+| categoryId     | integer       | not null              |
 
 * restaurantId references Restaurants
+* categoryId references Categories
