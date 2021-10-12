@@ -18,7 +18,7 @@
 | id             | integer       | not null, primary key |
 | name           | string        | not null, unique      |
 | location       | string        | not null, unique      |
-| phoneNumber    | integer       | unique                |
+| phoneNumber    | string        | unique                |
 | createdAt      | datetime      | not null              |
 | updatedAt      | datetime      | not null              |
 
